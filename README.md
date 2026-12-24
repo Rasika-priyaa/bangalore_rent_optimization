@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏙️ Bangalore Rent Optimizer
 **Data analytics + machine learning project:** find the best-value neighbourhood and spot overpriced rentals in Bangalore using real rent listings, real OpenStreetMap data and an ML fair-rent model.
 
@@ -56,3 +57,6 @@ Live listing scraping (with permission/ToS check), SHAP explanations, real commu
 - Built an end-to-end rent analytics platform: geocoded 880+ listings and engineered 15+ geospatial features from 8 OpenStreetMap layers (BallTree/haversine).
 - Trained and compared 4 regression models with CV and permutation importance; best model reached R² = __ (MAE ₹__); used out-of-fold predictions to flag overpriced listings.
 - Shipped a 6-tab Streamlit app with personalised multi-criteria scoring, hidden-gem detection and a fair-rent predictor; covered with pytest.
+=======
+# bangalore_rent_optimization
+>>>>>>> 9b39518e435715e2c1332a9d59dd07245e6a12ac
