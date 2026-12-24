@@ -1,0 +1,21 @@
+{
+  "built_at": "2026-12-10T03:10:39+00:00",
+  "cleaning": {
+    "bangalore_rows": 886,
+    "kept": 872,
+    "dropped_outliers": 14,
+    "kept_after_dedup": 872,
+    "geocoded_listings": 808
+  },
+  "osm_counts": {
+    "cafe": 1208,
+    "supermarket": 1171,
+    "park": 2144,
+    "bus_stop": 3612,
+    "metro": 97,
+    "police": 148,
+    "hospital": 1147,
+    "street_lamp": 6091
+  },
+  "best_model": "Gradient Boosting (tuned)"
+}

@@ -1,0 +1,34 @@
+{
+  "cafe": {
+    "count": 1208,
+    "fetched_at": "2026-12-08T16:48:09+00:00"
+  },
+  "supermarket": {
+    "count": 1171,
+    "fetched_at": "2026-12-08T17:06:21+00:00"
+  },
+  "park": {
+    "count": 2144,
+    "fetched_at": "2026-12-08T17:10:59+00:00"
+  },
+  "bus_stop": {
+    "count": 3612,
+    "fetched_at": "2026-12-08T17:29:21+00:00"
+  },
+  "metro": {
+    "count": 97,
+    "fetched_at": "2026-12-08T17:30:00+00:00"
+  },
+  "police": {
+    "count": 148,
+    "fetched_at": "2026-12-08T17:36:28+00:00"
+  },
+  "hospital": {
+    "count": 1147,
+    "fetched_at": "2026-12-08T17:39:54+00:00"
+  },
+  "street_lamp": {
+    "count": 6091,
+    "fetched_at": "2026-12-10T03:08:21+00:00"
+  }
+}

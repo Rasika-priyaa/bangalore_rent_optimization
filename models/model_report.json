@@ -1,0 +1,121 @@
+{
+  "best_model": "Gradient Boosting (tuned)",
+  "n_train": 646,
+  "n_test": 162,
+  "comparison": [
+    {
+      "model": "Baseline (median rent)",
+      "cv_rmse_log": 0.6879,
+      "MAE": 12174.809,
+      "MedianAE": 5000.0,
+      "RMSE": 28540.085,
+      "R2": -0.094,
+      "MAPE_%": 44.553,
+      "Within20%": 27.778
+    },
+    {
+      "model": "Ridge regression",
+      "cv_rmse_log": 0.3075,
+      "MAE": 6168.187,
+      "MedianAE": 2965.475,
+      "RMSE": 15610.8,
+      "R2": 0.673,
+      "MAPE_%": 23.193,
+      "Within20%": 51.852
+    },
+    {
+      "model": "Random Forest",
+      "cv_rmse_log": 0.3105,
+      "MAE": 5786.729,
+      "MedianAE": 2556.381,
+      "RMSE": 13747.051,
+      "R2": 0.746,
+      "MAPE_%": 22.482,
+      "Within20%": 56.79
+    },
+    {
+      "model": "Gradient Boosting (tuned)",
+      "cv_rmse_log": 0.2976,
+      "MAE": 5905.087,
+      "MedianAE": 2463.475,
+      "RMSE": 14128.351,
+      "R2": 0.732,
+      "MAPE_%": 22.746,
+      "Within20%": 54.938
+    }
+  ],
+  "importance": [
+    {
+      "feature": "Size",
+      "importance": 0.2788
+    },
+    {
+      "feature": "BHK",
+      "importance": 0.0446
+    },
+    {
+      "feature": "total_floors",
+      "importance": 0.0299
+    },
+    {
+      "feature": "Area Type",
+      "importance": 0.0165
+    },
+    {
+      "feature": "safety_proxy",
+      "importance": 0.0093
+    },
+    {
+      "feature": "hub_km",
+      "importance": 0.0074
+    },
+    {
+      "feature": "lat",
+      "importance": 0.0072
+    },
+    {
+      "feature": "Bathroom",
+      "importance": 0.0055
+    },
+    {
+      "feature": "cafes_1km",
+      "importance": 0.0051
+    },
+    {
+      "feature": "hospitals_2km",
+      "importance": 0.0043
+    },
+    {
+      "feature": "Furnishing Status",
+      "importance": 0.0042
+    },
+    {
+      "feature": "floor_no",
+      "importance": 0.0022
+    },
+    {
+      "feature": "lon",
+      "importance": 0.0018
+    },
+    {
+      "feature": "police_2km",
+      "importance": 0.0016
+    },
+    {
+      "feature": "street_lamps_500m",
+      "importance": 0.0005
+    }
+  ],
+  "oof_metrics": {
+    "MAE": 5324.372,
+    "MedianAE": 2391.078,
+    "RMSE": 12496.001,
+    "R2": 0.727,
+    "MAPE_%": 23.132,
+    "Within20%": 54.332
+  },
+  "interval_log": [
+    -0.36759124815049643,
+    0.3662925385569528
+  ]
+}
